@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ObrasCheck 2.0 - Document Preview</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed": "#001c39",
+                        "surface-container-highest": "#32353b",
+                        "error": "#ffb4ab",
+                        "inverse-primary": "#0060ab",
+                        "on-primary-fixed": "#001c39",
+                        "primary-container": "#0b6ec2",
+                        "primary-fixed": "#d3e3ff",
+                        "secondary": "#afc8ee",
+                        "tertiary-fixed-dim": "#ffb787",
+                        "on-primary-fixed-variant": "#004883",
+                        "surface-bright": "#36393f",
+                        "surface-dim": "#101419",
+                        "primary-fixed-dim": "#a3c9ff",
+                        "on-primary-container": "#e8efff",
+                        "surface-container": "#1d2025",
+                        "secondary-container": "#324a6b",
+                        "on-tertiary": "#512400",
+                        "on-background": "#e0e2ea",
+                        "on-error": "#690005",
+                        "surface-variant": "#32353b",
+                        "surface-container-lowest": "#0b0e13",
+                        "on-tertiary-fixed": "#311300",
+                        "secondary-fixed-dim": "#afc8ee",
+                        "inverse-on-surface": "#2d3036",
+                        "on-secondary-container": "#a1bae0",
+                        "secondary-fixed": "#d3e3ff",
+                        "tertiary": "#ffb787",
+                        "tertiary-fixed": "#ffdcc7",
+                        "outline": "#8b919d",
+                        "surface": "#101419",
+                        "inverse-surface": "#e0e2ea",
+                        "error-container": "#93000a",
+                        "on-tertiary-container": "#ffece1",
+                        "on-primary": "#00315d",
+                        "surface-container-low": "#191c21",
+                        "background": "#101419",
+                        "on-surface-variant": "#c1c7d3",
+                        "outline-variant": "#414752",
+                        "on-secondary-fixed-variant": "#304868",
+                        "surface-tint": "#a3c9ff",
+                        "on-tertiary-fixed-variant": "#733600",
+                        "tertiary-container": "#ac5400",
+                        "primary": "#a3c9ff",
+                        "surface-container-high": "#272a30",
+                        "on-secondary": "#173150",
+                        "on-error-container": "#ffdad6",
+                        "on-surface": "#e0e2ea"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit-4": "1rem",
+                        "unit-12": "3rem",
+                        "unit-6": "1.5rem",
+                        "container-max": "1280px",
+                        "unit-2": "0.5rem",
+                        "unit-1": "0.25rem",
+                        "gutter": "24px",
+                        "unit-8": "2rem",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "code": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "code": ["13px", {"lineHeight": "18px", "fontWeight": "500"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface border-b border-outline-variant dark:border-outline-variant flex justify-between items-center w-full px-unit-4 h-unit-12 docked full-width top-0 z-50">
+<button class="text-on-surface-variant hover:bg-surface-container transition-colors duration-200 p-unit-2 rounded-full focus:outline-none focus:ring-2 focus:ring-primary focus:border-[#0b6ec2]">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-headline-md-mobile text-headline-md-mobile font-bold text-on-surface dark:text-on-surface">Reporte Generado</h1>
+<div class="w-unit-10"></div> <!-- Placeholder to balance header -->
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col items-center justify-center p-unit-8 md:p-unit-12 gap-unit-8 overflow-y-auto bg-[#0e0e0e]">
+<!-- A4 Document Preview Card -->
+<div class="w-full max-w-[500px] aspect-[1/1.414] bg-[#ffffff] rounded border border-[#2a2a2a] shadow-lg flex flex-col overflow-hidden relative">
+<!-- Document Header -->
+<div class="bg-[#0b6ec2] text-[#ffffff] p-unit-6 flex items-center justify-center">
+<h2 class="font-headline-md text-headline-md tracking-wider">COTIZACIÓN</h2>
+</div>
+<!-- Document Body Content (Skeletal Mockup) -->
+<div class="p-unit-6 flex flex-col gap-unit-6 flex-grow">
+<!-- Info Grid -->
+<div class="grid grid-cols-2 gap-unit-4">
+<div class="flex flex-col gap-unit-1">
+<span class="font-label-sm text-label-sm text-[#8b919d]">FECHA</span>
+<span class="font-body-md text-body-md text-[#101419]">12 Oct 2023</span>
+</div>
+<div class="flex flex-col gap-unit-1 text-right">
+<span class="font-label-sm text-label-sm text-[#8b919d]">FOLIO</span>
+<span class="font-body-md text-body-md text-[#101419]">#COT-23-089</span>
+</div>
+</div>
+<!-- Client Details -->
+<div class="flex flex-col gap-unit-2 border-b border-[#e0e2ea] pb-unit-4">
+<span class="font-label-sm text-label-sm text-[#8b919d]">CLIENTE</span>
+<span class="font-body-lg text-body-lg text-[#101419] font-medium">Constructora Valles S.A.</span>
+<span class="font-body-md text-body-md text-[#414752]">Av. Reforma 200, Ciudad</span>
+</div>
+<!-- Line Items Table -->
+<div class="flex-grow overflow-hidden">
+<div class="flex justify-between border-b border-[#e0e2ea] pb-unit-2 mb-unit-2">
+<span class="font-label-sm text-label-sm text-[#8b919d]">DESCRIPCIÓN</span>
+<span class="font-label-sm text-label-sm text-[#8b919d]">MONTO</span>
+</div>
+<div class="flex flex-col gap-unit-3">
+<div class="flex justify-between items-center text-[#101419]">
+<span class="font-body-md text-body-md truncate max-w-[70%]">Inspección Estructural Fase 1</span>
+<span class="font-body-md text-body-md">$4,500.00</span>
+</div>
+<div class="flex justify-between items-center text-[#101419]">
+<span class="font-body-md text-body-md truncate max-w-[70%]">Análisis de Suelos</span>
+<span class="font-body-md text-body-md">$2,800.00</span>
+</div>
+<div class="flex justify-between items-center text-[#101419]">
+<span class="font-body-md text-body-md truncate max-w-[70%]">Reporte de Avance Mensual</span>
+<span class="font-body-md text-body-md">$1,200.00</span>
+</div>
+</div>
+</div>
+<!-- Totals -->
+<div class="mt-auto border-t border-[#e0e2ea] pt-unit-4 flex flex-col items-end gap-unit-2">
+<div class="flex justify-between w-1/2">
+<span class="font-body-md text-body-md text-[#414752]">Subtotal:</span>
+<span class="font-body-md text-body-md text-[#101419]">$8,500.00</span>
+</div>
+<div class="flex justify-between w-1/2">
+<span class="font-body-md text-body-md text-[#414752]">IVA (16%):</span>
+<span class="font-body-md text-body-md text-[#101419]">$1,360.00</span>
+</div>
+<div class="flex justify-between w-1/2 mt-unit-2">
+<span class="font-headline-md text-headline-md text-[#0b6ec2]">TOTAL:</span>
+<span class="font-headline-md text-headline-md text-[#101419]">$9,860.00</span>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<div class="bg-[#f5f5f5] p-unit-4 text-center">
+<span class="font-label-sm text-label-sm text-[#8b919d]">Generado por ObrasCheck 2.0</span>
+</div>
+</div>
+</main>
+<!-- Bottom Action Area -->
+<div class="bg-surface dark:bg-surface border-t border-[#2a2a2a] p-unit-6 flex flex-col gap-unit-4 w-full md:flex-row md:justify-center md:items-center">
+<button class="w-full md:w-auto bg-[#0b6ec2] text-[#ffffff] font-body-md text-body-md h-12 rounded flex items-center justify-center gap-unit-2 hover:bg-[#0060ab] transition-colors focus:outline-none focus:ring-2 focus:ring-[#0b6ec2] focus:ring-offset-2 focus:ring-offset-surface">
+<span class="material-symbols-outlined" data-icon="forum">forum</span>
+            Compartir por WhatsApp
+        </button>
+<button class="w-full md:w-auto bg-transparent border border-[#2a2a2a] text-[#f5f5f5] font-body-md text-body-md h-12 rounded flex items-center justify-center gap-unit-2 hover:bg-[#161616] transition-colors focus:outline-none focus:ring-2 focus:ring-[#0b6ec2] focus:ring-offset-2 focus:ring-offset-surface">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+            Descargar PDF
+        </button>
+</div>
+</body></html>

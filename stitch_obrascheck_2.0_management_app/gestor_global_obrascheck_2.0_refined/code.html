@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ObrasCheck 2.0 - Gestor Global</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "error-container": "#93000a",
+                "primary-fixed": "#d3e3ff",
+                "outline-variant": "#414752",
+                "background": "#101419",
+                "on-tertiary": "#512400",
+                "inverse-surface": "#e0e2ea",
+                "on-primary-fixed-variant": "#004883",
+                "surface-dim": "#101419",
+                "on-secondary": "#173150",
+                "tertiary-container": "#ac5400",
+                "surface-container": "#1d2025",
+                "outline": "#8b919d",
+                "on-background": "#e0e2ea",
+                "on-error": "#690005",
+                "surface-container-lowest": "#0b0e13",
+                "secondary-fixed-dim": "#afc8ee",
+                "surface-bright": "#36393f",
+                "inverse-primary": "#0060ab",
+                "secondary-container": "#324a6b",
+                "surface-container-high": "#272a30",
+                "on-primary-container": "#e8efff",
+                "tertiary-fixed-dim": "#ffb787",
+                "primary-fixed-dim": "#a3c9ff",
+                "secondary": "#afc8ee",
+                "surface": "#101419",
+                "tertiary": "#ffb787",
+                "on-tertiary-container": "#ffece1",
+                "on-tertiary-fixed": "#311300",
+                "on-primary-fixed": "#001c39",
+                "error": "#ffb4ab",
+                "on-secondary-fixed-variant": "#304868",
+                "on-primary": "#00315d",
+                "on-surface-variant": "#c1c7d3",
+                "inverse-on-surface": "#2d3036",
+                "tertiary-fixed": "#ffdcc7",
+                "secondary-fixed": "#d3e3ff",
+                "primary-container": "#0b6ec2",
+                "surface-tint": "#a3c9ff",
+                "surface-container-low": "#191c21",
+                "surface-variant": "#32353b",
+                "on-error-container": "#ffdad6",
+                "on-tertiary-fixed-variant": "#733600",
+                "surface-container-highest": "#32353b",
+                "primary": "#a3c9ff",
+                "on-surface": "#e0e2ea",
+                "on-secondary-fixed": "#001c39",
+                "on-secondary-container": "#a1bae0"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+        },
+        "spacing": {
+                "unit-1": "0.25rem",
+                "unit-8": "2rem",
+                "container-max": "1280px",
+                "gutter": "24px",
+                "unit-12": "3rem",
+                "unit-2": "0.5rem",
+                "base": "4px",
+                "unit-6": "1.5rem",
+                "unit-4": "1rem"
+        },
+        "fontFamily": {
+                "display-lg": [
+                        "Inter"
+                ],
+                "label-sm": [
+                        "Inter"
+                ],
+                "headline-lg-mobile": [
+                        "Inter"
+                ],
+                "headline-lg": [
+                        "Inter"
+                ],
+                "code": [
+                        "Inter"
+                ],
+                "headline-md": [
+                        "Inter"
+                ],
+                "body-lg": [
+                        "Inter"
+                ],
+                "body-md": [
+                        "Inter"
+                ]
+        },
+        "fontSize": {
+                "display-lg": [
+                        "48px",
+                        {
+                                "lineHeight": "56px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "label-sm": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-lg-mobile": [
+                        "24px",
+                        {
+                                "lineHeight": "32px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "code": [
+                        "13px",
+                        {
+                                "lineHeight": "18px",
+                                "fontWeight": "500"
+                        }
+                ],
+                "headline-md": [
+                        "20px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-lg": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-md": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "fontWeight": "400"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+</style>
+</head>
+<body class="bg-[#000000] text-on-background min-h-screen flex flex-col font-body-lg">
+<!-- TopAppBar -->
+<header class="w-full h-16 flex items-center border-b border-surface-variant bg-[#000000]">
+<div class="flex justify-between items-center px-gutter w-full max-w-screen-xl mx-auto">
+<h1 class="font-headline-md text-headline-md text-on-surface">Tus Obras</h1>
+<span class="material-symbols-outlined text-on-surface cursor-pointer hover:bg-surface-container-high transition-colors p-base rounded-full" data-icon="settings">settings</span>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-screen-md mx-auto px-gutter py-unit-6 pb-32">
+<!-- Minimalist Project Cards -->
+<div class="flex flex-col gap-unit-4">
+<!-- Pre-loaded Card -->
+<div class="border border-surface-variant rounded-xl p-unit-4 hover:border-primary-container transition-colors cursor-pointer group flex justify-between items-center gap-unit-4">
+<h3 class="font-headline-md text-headline-md text-on-surface font-medium group-hover:text-primary transition-colors leading-tight">Proyecto de Prueba - Residencial</h3>
+<div class="border border-outline-variant rounded-full px-unit-2 py-unit-1 flex-shrink-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">En Curso</span>
+</div>
+</div>
+<!-- Placeholder Card 2 -->
+<div class="border border-surface-variant rounded-xl p-unit-4 hover:border-primary-container transition-colors cursor-pointer group flex justify-between items-center gap-unit-4">
+<h3 class="font-headline-md text-headline-md text-on-surface font-medium group-hover:text-primary transition-colors leading-tight">Edificio Corporativo Norte</h3>
+<div class="border border-outline-variant rounded-full px-unit-2 py-unit-1 flex-shrink-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Planificación</span>
+</div>
+</div>
+</div>
+<!-- Primary Action Button -->
+<div class="mt-unit-8">
+<button class="w-full bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase tracking-wider py-unit-4 rounded-xl active:opacity-90 transition-opacity">
+                + Crear Nueva Obra
+            </button>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 w-full z-50 h-20 bg-surface dark:bg-surface border-t border-surface-variant flex justify-around items-center px-4 md:hidden">
+<div class="flex flex-col items-center justify-center text-primary-fixed cursor-pointer active:scale-95 transition-transform">
+<span class="material-symbols-outlined mb-1" data-icon="dashboard" data-weight="fill" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-label-sm text-label-sm">Dashboard</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary-fixed transition-colors cursor-pointer active:scale-95 transition-transform">
+<span class="material-symbols-outlined mb-1" data-icon="inventory_2">inventory_2</span>
+<span class="font-label-sm text-label-sm">Inventory</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary-fixed transition-colors cursor-pointer active:scale-95 transition-transform">
+<span class="material-symbols-outlined mb-1" data-icon="assessment">assessment</span>
+<span class="font-label-sm text-label-sm">Reports</span>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ObrasCheck 2.0 - Login</title>
+<!-- Google Fonts & Material Symbols -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-fixed": "#001c39",
+                      "surface-container-highest": "#32353b",
+                      "error": "#ffb4ab",
+                      "inverse-primary": "#0060ab",
+                      "on-primary-fixed": "#001c39",
+                      "primary-container": "#0b6ec2",
+                      "primary-fixed": "#d3e3ff",
+                      "secondary": "#afc8ee",
+                      "tertiary-fixed-dim": "#ffb787",
+                      "on-primary-fixed-variant": "#004883",
+                      "surface-bright": "#36393f",
+                      "surface-dim": "#101419",
+                      "primary-fixed-dim": "#a3c9ff",
+                      "on-primary-container": "#e8efff",
+                      "surface-container": "#1d2025",
+                      "secondary-container": "#324a6b",
+                      "on-tertiary": "#512400",
+                      "on-background": "#e0e2ea",
+                      "on-error": "#690005",
+                      "surface-variant": "#32353b",
+                      "surface-container-lowest": "#0b0e13",
+                      "on-tertiary-fixed": "#311300",
+                      "secondary-fixed-dim": "#afc8ee",
+                      "inverse-on-surface": "#2d3036",
+                      "on-secondary-container": "#a1bae0",
+                      "secondary-fixed": "#d3e3ff",
+                      "tertiary": "#ffb787",
+                      "tertiary-fixed": "#ffdcc7",
+                      "outline": "#8b919d",
+                      "surface": "#101419",
+                      "inverse-surface": "#e0e2ea",
+                      "error-container": "#93000a",
+                      "on-tertiary-container": "#ffece1",
+                      "on-primary": "#00315d",
+                      "surface-container-low": "#191c21",
+                      "background": "#101419",
+                      "on-surface-variant": "#c1c7d3",
+                      "outline-variant": "#414752",
+                      "on-secondary-fixed-variant": "#304868",
+                      "surface-tint": "#a3c9ff",
+                      "on-tertiary-fixed-variant": "#733600",
+                      "tertiary-container": "#ac5400",
+                      "primary": "#a3c9ff",
+                      "surface-container-high": "#272a30",
+                      "on-secondary": "#173150",
+                      "on-error-container": "#ffdad6",
+                      "on-surface": "#e0e2ea"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "unit-4": "1rem",
+                      "unit-12": "3rem",
+                      "unit-6": "1.5rem",
+                      "container-max": "1280px",
+                      "unit-2": "0.5rem",
+                      "unit-1": "0.25rem",
+                      "gutter": "24px",
+                      "unit-8": "2rem",
+                      "base": "4px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "code": ["Inter"],
+                      "display-lg": ["Inter"],
+                      "label-sm": ["Inter"],
+                      "body-md": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "headline-md": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "code": ["13px", {"lineHeight": "18px", "fontWeight": "500"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest text-on-surface min-h-screen flex items-center justify-center p-unit-8 md:p-unit-12">
+<!-- Main Content Canvas (Login Box) -->
+<main class="w-full max-w-[400px] flex flex-col gap-unit-8">
+<!-- Header -->
+<header class="flex flex-col gap-unit-2 text-center mb-unit-4">
+<h1 class="font-headline-lg text-headline-lg md:font-display-lg md:text-display-lg text-on-surface tracking-tight">ObrasCheck 2.0</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Accede al panel de control</p>
+</header>
+<!-- Form Area -->
+<form class="flex flex-col gap-unit-6" onsubmit="event.preventDefault();">
+<!-- Email Input -->
+<div class="flex flex-col gap-unit-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase" for="email">Correo Electrónico</label>
+<input class="bg-surface-container-lowest text-on-surface font-body-md text-body-md p-unit-4 border border-surface-container-highest focus:border-primary-container focus:ring-0 focus:outline-none transition-colors w-full rounded-DEFAULT" id="email" name="email" placeholder="ingeniero@proyecto.com" type="email"/>
+</div>
+<!-- Password Input -->
+<div class="flex flex-col gap-unit-2">
+<div class="flex justify-between items-center">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase" for="password">Contraseña</label>
+<a class="font-label-sm text-label-sm text-primary hover:text-primary-container transition-colors" href="#">¿Olvidaste tu contraseña?</a>
+</div>
+<input class="bg-surface-container-lowest text-on-surface font-body-md text-body-md p-unit-4 border border-surface-container-highest focus:border-primary-container focus:ring-0 focus:outline-none transition-colors w-full rounded-DEFAULT" id="password" name="password" placeholder="••••••••" type="password"/>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-unit-4 mt-unit-2">
+<!-- Primary CTA -->
+<button class="w-full bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase py-unit-4 px-unit-6 rounded-DEFAULT hover:bg-inverse-primary transition-colors flex justify-center items-center gap-unit-2" type="submit">
+                    Iniciar Sesión
+                    <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<!-- Divider -->
+<div class="relative flex py-unit-4 items-center">
+<div class="flex-grow border-t border-surface-container-highest"></div>
+<span class="flex-shrink-0 mx-4 text-on-surface-variant font-label-sm text-label-sm">O</span>
+<div class="flex-grow border-t border-surface-container-highest"></div>
+</div>
+<!-- Secondary CTA (Google) -->
+<button class="w-full bg-transparent border border-surface-container-highest text-on-surface font-label-sm text-label-sm py-unit-4 px-unit-6 rounded-DEFAULT hover:bg-surface-container-low transition-colors flex justify-center items-center gap-unit-2" type="button">
+<svg class="w-4 h-4" fill="none" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M22.56 12.25C22.56 11.47 22.49 10.72 22.36 10H12V14.26H17.92C17.67 15.63 16.89 16.79 15.72 17.57V20.34H19.28C21.36 18.42 22.56 15.6 22.56 12.25Z" fill="#4285F4"></path>
+<path d="M12 23C14.97 23 17.46 22.02 19.28 20.34L15.72 17.57C14.74 18.23 13.48 18.63 12 18.63C9.14001 18.63 6.71001 16.7 5.84001 14.12H2.17001V16.97C3.99001 20.58 7.71001 23 12 23Z" fill="#34A853"></path>
+<path d="M5.84001 14.12C5.62001 13.46 5.49001 12.74 5.49001 12C5.49001 11.26 5.62001 10.54 5.84001 9.88001V7.03001H2.17001C1.43001 8.51001 1 10.2 1 12C1 13.8 1.43001 15.49 2.17001 16.97L5.84001 14.12Z" fill="#FBBC05"></path>
+<path d="M12 5.38C13.62 5.38 15.06 5.93 16.2 7.02L19.36 3.86C17.46 2.09 14.97 1 12 1C7.71001 1 3.99001 3.42 2.17001 7.03L5.84001 9.88C6.71001 7.3 9.14001 5.38 12 5.38Z" fill="#EA4335"></path>
+</svg>
+                    Continuar con Google
+                </button>
+</div>
+</form>
+<!-- Footer Links -->
+<footer class="text-center mt-unit-8">
+<p class="font-body-md text-body-md text-on-surface-variant">
+                ¿No tienes una cuenta? <a class="text-primary hover:text-primary-container transition-colors" href="#">Solicitar acceso</a>
+</p>
+</footer>
+</main>
+</body></html>

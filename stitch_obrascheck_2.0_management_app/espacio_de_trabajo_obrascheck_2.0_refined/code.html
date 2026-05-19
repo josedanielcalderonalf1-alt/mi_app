@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Espacio de Trabajo</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "error-container": "#93000a",
+                "primary-fixed": "#d3e3ff",
+                "outline-variant": "#414752",
+                "background": "#101419",
+                "on-tertiary": "#512400",
+                "inverse-surface": "#e0e2ea",
+                "on-primary-fixed-variant": "#004883",
+                "surface-dim": "#101419",
+                "on-secondary": "#173150",
+                "tertiary-container": "#ac5400",
+                "surface-container": "#1d2025",
+                "outline": "#8b919d",
+                "on-background": "#e0e2ea",
+                "on-error": "#690005",
+                "surface-container-lowest": "#0b0e13",
+                "secondary-fixed-dim": "#afc8ee",
+                "surface-bright": "#36393f",
+                "inverse-primary": "#0060ab",
+                "secondary-container": "#324a6b",
+                "surface-container-high": "#272a30",
+                "on-primary-container": "#e8efff",
+                "tertiary-fixed-dim": "#ffb787",
+                "primary-fixed-dim": "#a3c9ff",
+                "secondary": "#afc8ee",
+                "surface": "#101419",
+                "tertiary": "#ffb787",
+                "on-tertiary-container": "#ffece1",
+                "on-tertiary-fixed": "#311300",
+                "on-primary-fixed": "#001c39",
+                "error": "#ffb4ab",
+                "on-secondary-fixed-variant": "#304868",
+                "on-primary": "#00315d",
+                "on-surface-variant": "#c1c7d3",
+                "inverse-on-surface": "#2d3036",
+                "tertiary-fixed": "#ffdcc7",
+                "secondary-fixed": "#d3e3ff",
+                "primary-container": "#0b6ec2",
+                "surface-tint": "#a3c9ff",
+                "surface-container-low": "#191c21",
+                "surface-variant": "#32353b",
+                "on-error-container": "#ffdad6",
+                "on-tertiary-fixed-variant": "#733600",
+                "surface-container-highest": "#32353b",
+                "primary": "#a3c9ff",
+                "on-surface": "#e0e2ea",
+                "on-secondary-fixed": "#001c39",
+                "on-secondary-container": "#a1bae0"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+        },
+        "spacing": {
+                "unit-1": "0.25rem",
+                "unit-8": "2rem",
+                "container-max": "1280px",
+                "gutter": "24px",
+                "unit-12": "3rem",
+                "unit-2": "0.5rem",
+                "base": "4px",
+                "unit-6": "1.5rem",
+                "unit-4": "1rem"
+        },
+        "fontFamily": {
+                "display-lg": [
+                        "Inter"
+                ],
+                "label-sm": [
+                        "Inter"
+                ],
+                "headline-lg-mobile": [
+                        "Inter"
+                ],
+                "headline-lg": [
+                        "Inter"
+                ],
+                "code": [
+                        "Inter"
+                ],
+                "headline-md": [
+                        "Inter"
+                ],
+                "body-lg": [
+                        "Inter"
+                ],
+                "body-md": [
+                        "Inter"
+                ]
+        },
+        "fontSize": {
+                "display-lg": [
+                        "48px",
+                        {
+                                "lineHeight": "56px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "label-sm": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-lg-mobile": [
+                        "24px",
+                        {
+                                "lineHeight": "32px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "code": [
+                        "13px",
+                        {
+                                "lineHeight": "18px",
+                                "fontWeight": "500"
+                        }
+                ],
+                "headline-md": [
+                        "20px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-lg": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-md": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "fontWeight": "400"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-lg text-body-lg overflow-hidden">
+<!-- TopAppBar -->
+<header class="w-full h-16 flex items-center bg-surface dark:bg-surface border-b border-surface-variant flat no-shadows z-40 relative">
+<div class="flex justify-between items-center px-unit-6 w-full max-w-screen-xl mx-auto">
+<button aria-label="Go back" class="text-on-surface dark:text-on-surface active:opacity-80 transition-opacity hover:bg-surface-container-high p-2 rounded -ml-2">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="font-headline-md text-headline-md text-on-surface">
+                Casa Juan Pérez
+            </div>
+<div class="w-10"></div> <!-- Placeholder for balance -->
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="flex-1 flex flex-col relative w-full max-w-screen-xl mx-auto pb-20">
+<!-- Central Giant Action Area -->
+<div class="flex-1 flex flex-col items-center justify-center w-full mt-unit-12">
+<!-- Gigantic Button -->
+<button class="w-[320px] h-[320px] rounded-full bg-primary-container text-on-primary-container flex items-center justify-center active:bg-inverse-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-4 focus:ring-offset-background group shadow-lg">
+<span class="material-symbols-outlined text-[100px] font-light group-active:scale-95 transition-transform duration-200">add</span>
+</button>
+<!-- Subtext -->
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-widest uppercase mt-unit-8">
+                Registrar
+            </span>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 h-20 bg-surface dark:bg-surface border-t border-surface-variant flat no-shadows">
+<div class="flex justify-around items-center w-full px-unit-4 h-full max-w-screen-xl mx-auto">
+<!-- Item 1: Active -->
+<button class="flex flex-col items-center justify-center text-primary active:scale-95 transition-transform hover:text-primary w-20 gap-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-label-sm text-label-sm">Dashboard</span>
+</button>
+<!-- Item 2: Inactive -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant active:scale-95 transition-transform hover:text-on-surface w-20 gap-1">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="font-label-sm text-label-sm">Inventory</span>
+</button>
+<!-- Item 3: Inactive -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant active:scale-95 transition-transform hover:text-on-surface w-20 gap-1">
+<span class="material-symbols-outlined">assessment</span>
+<span class="font-label-sm text-label-sm">Reports</span>
+</button>
+</div>
+</nav>
+</body></html>
